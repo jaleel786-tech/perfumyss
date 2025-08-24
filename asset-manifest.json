@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ninja-perfumy/static/css/main.d3df5433.css",
+    "main.js": "/ninja-perfumy/static/js/main.b5fd87aa.js",
+    "static/media/one.jpg": "/ninja-perfumy/static/media/one.4704b9d800baa90638a5.jpg",
+    "static/media/three.jpg": "/ninja-perfumy/static/media/three.c90cbb807ae45315f20f.jpg",
+    "index.html": "/ninja-perfumy/index.html",
+    "main.d3df5433.css.map": "/ninja-perfumy/static/css/main.d3df5433.css.map",
+    "main.b5fd87aa.js.map": "/ninja-perfumy/static/js/main.b5fd87aa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3df5433.css",
+    "static/js/main.b5fd87aa.js"
+  ]
+}
